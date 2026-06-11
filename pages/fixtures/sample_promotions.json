@@ -1,0 +1,29 @@
+[
+  {"model": "pages.promotion", "pk": 1, "fields": {
+    "title": "Суповой понедельник", "day": "Понедельник", "badge": "-30%", "order": 1, "is_active": true,
+    "description": "Каждый понедельник скидка 30% на все супы. Согреваемся борщом и солянкой в начале недели."}},
+
+  {"model": "pages.promotion", "pk": 2, "fields": {
+    "title": "Салаты 1+1=3", "day": "Вторник", "badge": "1+1=3", "order": 2, "is_active": true,
+    "description": "По вторникам заказывайте два салата — третий в подарок. Идеально для компании."}},
+
+  {"model": "pages.promotion", "pk": 3, "fields": {
+    "title": "Сладкая среда", "day": "Среда", "badge": "-50%", "order": 3, "is_active": true,
+    "description": "В среду все десерты со скидкой 50% при заказе любого горячего напитка."}},
+
+  {"model": "pages.promotion", "pk": 4, "fields": {
+    "title": "Горячий четверг", "day": "Четверг", "badge": "-25%", "order": 4, "is_active": true,
+    "description": "Скидка 25% на все горячие блюда. Бефстроганов и чебуреки ждут вас."}},
+
+  {"model": "pages.promotion", "pk": 5, "fields": {
+    "title": "Бизнес-ланч", "day": "Будни, 12:00–16:00", "badge": "от 450 ₽", "order": 5, "is_active": true,
+    "description": "Комплексный обед из супа, горячего и напитка по специальной цене в будние дни."}},
+
+  {"model": "pages.promotion", "pk": 6, "fields": {
+    "title": "Семейные выходные", "day": "Суббота и воскресенье", "badge": "-15%", "order": 6, "is_active": true,
+    "description": "Скидка 15% на весь счёт для заказов от 2500 ₽. Приходите всей семьёй."}},
+
+  {"model": "pages.promotion", "pk": 7, "fields": {
+    "title": "Десерт в день рождения", "day": "Весь месяц", "badge": "Подарок", "order": 7, "is_active": true,
+    "description": "Именинникам — фирменный десерт в подарок при предъявлении документа в течение недели до и после праздника."}}
+]

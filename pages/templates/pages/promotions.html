@@ -1,0 +1,36 @@
+{% extends "catalog/base.html" %}
+
+{% block title %}Акции ресторана{% endblock %}
+{% block category_bar %}{% endblock %}
+
+{% block content %}
+<section class="container">
+  <div class="hero">
+    <div class="eyebrow">Выгодно каждый день</div>
+    <h1>Акции ресторана</h1>
+    <p>Скидки по дням недели, комбо-предложения и подарки. Планируйте визит и экономьте.</p>
+    <div class="rule"></div>
+  </div>
+
+  {% if promotions %}
+    <div class="promo-grid">
+      {% for promo in promotions %}
+        <article class="promo-card">
+          {% if promo.badge %}<div class="promo-badge">{{ promo.badge }}</div>{% endif %}
+          {% if promo.day %}<div class="promo-day">{{ promo.day }}</div>{% endif %}
+          <h2 class="promo-title">{{ promo.title }}</h2>
+          <p class="promo-desc">{{ promo.description }}</p>
+        </article>
+      {% endfor %}
+    </div>
+    <p class="muted" style="text-align:center;padding-bottom:50px">
+      Акции не суммируются между собой. Подробности уточняйте у официанта.
+    </p>
+  {% else %}
+    <div class="empty">
+      <div class="big">🎁</div>
+      <p>Сейчас активных акций нет. Загляните позже!</p>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}
